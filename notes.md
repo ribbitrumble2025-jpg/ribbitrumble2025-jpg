@@ -18,3 +18,4 @@
 - 2026-11-26 · rpc was flaky, swapped endpoint
 - 2026-11-27 · bump deps
 - 2026-11-28 · bump deps
+- 2026-11-29 · tidy the wallet list
