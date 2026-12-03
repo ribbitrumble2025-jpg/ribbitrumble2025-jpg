@@ -21,3 +21,4 @@
 - 2026-11-29 · tidy the wallet list
 - 2026-11-30 · bump deps
 - 2026-12-01 · read the pump.fun docs
+- 2026-12-02 · fix a typo
