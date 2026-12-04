@@ -22,3 +22,4 @@
 - 2026-11-30 · bump deps
 - 2026-12-01 · read the pump.fun docs
 - 2026-12-02 · fix a typo
+- 2026-12-03 · clean logs
